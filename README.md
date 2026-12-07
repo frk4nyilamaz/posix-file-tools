@@ -1,3 +1,5 @@
+![FileSystem project cover](assets/project-cover.svg)
+
 # FileSystem (CLI File Management Tool)
 
 An experimental learning project written in C to practice basic file handling with the C standard library and POSIX system calls (`unistd.h`, `fcntl.h`).
